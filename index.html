@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="extractor.js" defer></script>
+    <script src="renderer.js" defer></script>
+    <script src="eventListeners.js" defer></script>
+    <script src="cube.js" defer></script>
+    <script src="main.js" defer></script>
+</head>
+
+<body style="display: flex; justify-content: center; align-items: center;">
+    <div style="position: absolute; top: 20px; left: 20px; z-index: 10; background: rgba(255, 255, 255, 0.8); padding: 10px; border-radius: 5px; display: flex; flex-direction: column; align-items: center;">
+        <input type="file" id="fileInput" accept=".obj">
+        <label for="fileInput">Choose an OBJ file</label>
+    </div>
+    <canvas id="canvas"></canvas>
+</body>
+
+</html>
